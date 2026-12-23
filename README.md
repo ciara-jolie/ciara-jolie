@@ -1,5 +1,8 @@
-## Hi there 👋
-
+## elloo...
+## 🌱 I’m currently learning: pharmacology, genomic research, and coagulation
+## 💬 Ask me about dance, sports, or travel
+## 🤔 I’m looking for help with: genomic research, DNA methylation, and RNA sequencing
+## 😄 Pronouns: she/her
 <!--
 **ciara-jolie/ciara-jolie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
